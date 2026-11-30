@@ -13,7 +13,7 @@ function zone(x0,y0,x1,y1,col,label){
  var o=I(x0+30,y1-34,0),k=ISO.cam.s;
  se('text',{transform:'matrix('+(0.866*k)+' '+(0.5*k)+' '+(-0.866*k)+' '+(0.5*k)+' '+o[0]+' '+o[1]+')',x:0,y:0,style:'font:700 22px Inter;fill:'+col+';letter-spacing:.14em;opacity:.9'},label,floor);}
 zone(0,-620,960,540,'#4F8FC9','KURUMSAL AĞ');
-zone(1300,-40,1820,560,'#9B6FD8','GİZLİ (HAVA BOŞLUKLU)');
+zone(1300,-40,1820,560,'#9B6FD8','KAPALI (HAVA BOŞLUKLU)');
 ISO.P([[1000,-1700],[2040,-1700],[2040,-380],[1300,-380],[1300,-1260],[1000,-1260]].map(function(q){return I(q[0],q[1]);}),'url(#fl)','#2CC4D9',floor,2.2);
 function flab(x,y,col,label){var o=I(x,y,0),k=ISO.cam.s;se('text',{transform:'matrix('+(0.866*k)+' '+(0.5*k)+' '+(-0.866*k)+' '+(0.5*k)+' '+o[0]+' '+o[1]+')',x:0,y:0,style:'font:700 22px Inter;fill:'+col+';letter-spacing:.14em;opacity:.9'},label,floor);}
 flab(1330,-414,'#2CC4D9','OT AĞI');

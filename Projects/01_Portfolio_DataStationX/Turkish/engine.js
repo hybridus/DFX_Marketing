@@ -41,7 +41,7 @@ function flowOn(fi,t){
 var CAPS=[
 [0.6,3.6,'DataFlowX','Güvenlik bölgeleri arasında güvenli dosya aktarımı'],
 [4,7,'KURUMSAL AĞ','Günlük BT: çalışanlar, masaüstleri, standart ağ'],
-[9,11.5,'GİZLİ AĞ','Hava boşluklu. Hassas veri, dışarıdan doğrudan bağlantı yok'],
+[9,11.5,'KAPALI AĞ','Hava boşluklu. Hassas veri, dışarıdan doğrudan bağlantı yok'],
 [13.5,16.5,'OT AĞI  ·  İZOLE OT','OT ağındaki CNC makineleri ve ağa hiç bağlı olmayan CNC’ler'],
 [24,30,'Kurumsal ortam','Tek istasyon. Tek platform. Korunan her bölgeye tek yönlü ağ geçidi.'],
 [32.5,50,'DFX Media Transfer Station','Kimlik kartı, USB medya, dosyalar ve hedef istasyonda seçilir'],
@@ -78,7 +78,7 @@ var BUB=[
 function R(g,x,y,w,h,r,fill,stroke,sw){return el('rect',{x:x,y:y,width:w,height:h,rx:r,fill:fill,stroke:stroke||'none','stroke-width':sw||0},g);}
 function T(g,x,y,txt,st,anchor){return el('text',{x:x,y:y,'text-anchor':anchor||'start',style:st},g,txt);}
 var FILES=[['STEP','#4F8FC9','design_v7.step','4.2 MB'],['PDF','#B3121F','report_q3.pdf','1.1 MB'],['XLS','#3DDC84','budget.xlsx','380 KB'],['DOC','#9B6FD8','specification.docx','920 KB']];
-var DEST=[['Kurumsal ağ','Standart ağ','#4F8FC9'],['Gizli ağ','Hava boşluklu','#9B6FD8'],['OT ağı','Makineler ve CNC','#2CC4D9']];
+var DEST=[['Kurumsal ağ','Standart ağ','#4F8FC9'],['Kapalı ağ','Hava boşluklu','#9B6FD8'],['OT ağı','Makineler ve CNC','#2CC4D9']];
 function drawFiles(g,bx,by,w,h,tt){
  T(g,bx+20,by+30,'DOSYA SEÇ','font:700 15px Inter;fill:#F5A800;letter-spacing:.14em');
  T(g,bx+w-20,by+30,'USB bellek · 10 dosya','font:500 13px Inter;fill:#8D97A3','end');
