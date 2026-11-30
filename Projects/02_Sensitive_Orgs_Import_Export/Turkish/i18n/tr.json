@@ -8,12 +8,12 @@
 ],
 [
 "'PUBLIC NETWORK','Everyday IT: staff, partners, the internet side'",
-"'AÇIK AĞ','Günlük BT: personel, ortaklar, internet tarafı'",
+"'AÇIK AĞ','İnternet bağlantılı. Personel, ortaklar, internet tarafı'",
 1
 ],
 [
 "'CLASSIFIED NETWORK','Air-gapped. Sensitive data, no direct connection in'",
-"'GİZLİ AĞ','Hava boşluklu. Hassas veri, dışarıdan doğrudan bağlantı yok'",
+"'KAPALI AĞ','Hava boşluklu. Hassas veri, dışarıdan doğrudan bağlantı yok'",
 1
 ],
 [
@@ -23,12 +23,12 @@
 ],
 [
 "'DFX Media Transfer Station','Identity verified, USB media from partners, files and destination chosen on the station'",
-"'DFX Media Transfer Station','Kimlik doğrulanır; ortak USB’si, dosyalar ve hedef istasyonda seçilir'",
+"'DFX Media Transfer Station','Kimlik doğrulanır; dış paydaş ve açık kaynak verileri USB ile alınır'",
 1
 ],
 [
 "'Files from the internet','A right-click, Send To Classified Network. No USB needed.'",
-"'İnternetten gelen dosyalar','Sağ tık, Gönder, Gizli Ağ. USB gerekmez.'",
+"'İnternet ve e-postadan gelen dosyalar','Sağ tık, Gönder, Kapalı Ağ. USB gerekmez.'",
 1
 ],
 [
@@ -48,7 +48,7 @@
 ],
 [
 "'Sealed and stored','Approved files are signed, tamper-evident, stored in DFX One.'",
-"'Mühürlendi ve saklandı','Onaylı dosyalar imzalanır, kurcalama tespit edilir, DFX One’da saklanır.'",
+"'Mühürlendi ve saklandı','Onaylı dosyalar imzalanır, değiştirme tespit edilir, DFX One’da saklanır.'",
 1
 ],
 [
@@ -58,12 +58,12 @@
 ],
 [
 "'Delivered inside Classified','Seal verified. Chain of custody intact.'",
-"'Gizli ağın içinde teslim edildi','Mühür doğrulandı. Gözetim zinciri bozulmadı.'",
+"'Kapalı ağın içinde teslim edildi','Mühür doğrulandı. Gözetim zinciri bozulmadı.'",
 1
 ],
 [
 "'DFX One portal, inside Classified','Verify identity, select files, choose the public network, encrypt for partner delivery'",
-"'DFX One portalı, Gizli ağın içinde','Kimlik doğrula, dosyaları seç, açık ağı seç, ortak teslimi için şifrele'",
+"'DFX One portalı, Kapalı ağın içinde','Kimlik doğrula, dosyaları seç, açık ağı seç, taşınabilir bellek için şifrele'",
 1
 ],
 [
@@ -73,12 +73,12 @@
 ],
 [
 "'Approval by the data owner','Inside Classified, before anything leaves'",
-"'Veri sahibinin onayı','Gizli ağın içinde, hiçbir şey çıkmadan önce'",
+"'Yönetici veya operatör onayı','Kapalı ağın içinde, hiçbir şey çıkmadan önce'",
 1
 ],
 [
 "'Sealed and stored','Approved files wait inside Classified.'",
-"'Mühürlendi ve saklandı','Onaylı dosyalar Gizli ağın içinde bekler.'",
+"'Mühürlendi ve saklandı','Onaylı dosyalar Kapalı ağın içinde bekler.'",
 1
 ],
 [
@@ -93,27 +93,27 @@
 ],
 [
 "'Delivery to the Cooperation Partner Organization','The encrypted files stay unreadable if the USB is lost or stolen'",
-"'İş birliği yapılan kuruma teslim','USB kaybolsa ya da çalınsa şifreli dosyalar okunamaz kalır'",
+"'İlgili kuruma teslim','USB kaybolsa ya da çalınsa şifreli dosyalar okunamaz kalır'",
 1
 ],
 [
 "'CHAPTER 1','Into Classified'",
-"'BÖLÜM 1','Gizli ağa giriş'",
+"'BÖLÜM 1','Kapalı ağa giriş'",
 1
 ],
 [
 "'CHAPTER 2','Out of Classified'",
-"'BÖLÜM 2','Gizli ağdan çıkış'",
+"'BÖLÜM 2','Kapalı ağdan çıkış'",
 1
 ],
 [
 "'One bad file is enough to compromise a whole network.'",
-"'Tek bir kötü dosya, bütün bir ağı tehlikeye atmaya yeter.'",
+"'Tek bir zararlı dosya, bütün bir ağı tehlikeye atmaya yeter.'",
 1
 ],
 [
 "'COOPERATION PARTNER ORGANIZATION'",
-"'İŞ BİRLİĞİ YAPILAN KURUM'",
+"'İLGİLİ KURUM'",
 1
 ],
 [
@@ -123,12 +123,12 @@
 ],
 [
 "'Nothing crosses unseen.'",
-"'Hiçbir şey görülmeden geçmez.'",
+"'Her işlem kayıt altında.'",
 1
 ],
 [
 "'Nothing crosses unrecorded.'",
-"'Hiçbir şey kaydedilmeden geçmez.'",
+"'Her işlem hızlı.'",
 1
 ],
 [
@@ -168,7 +168,7 @@
 ],
 [
 "'intel_summary_Q3.pdf'",
-"'istihbarat_ozeti_Q3.pdf'",
+"'onemli_veri_ozeti_Q3.pdf'",
 1
 ],
 [
@@ -298,7 +298,7 @@
 ],
 [
 "['Classified network','Air-gapped','#9B6FD8']",
-"['Gizli ağ','Hava boşluklu','#9B6FD8']",
+"['Kapalı ağ','Hava boşluklu','#9B6FD8']",
 1
 ],
 [
@@ -318,7 +318,7 @@
 ],
 [
 "'Nothing has touched the network yet'",
-"'Henüz hiçbir şey ağa dokunmadı'",
+"'Kontrolsüz temas olmamalı'",
 1
 ],
 [
@@ -338,7 +338,7 @@
 ],
 [
 "'Classified Network'",
-"'Gizli Ağ'",
+"'Kapalı Ağ'",
 1
 ],
 [
@@ -363,7 +363,7 @@
 ],
 [
 "'Destination: Classified','Rule: allow'",
-"'Hedef: Gizli ağ','Kural: izin ver'",
+"'Hedef: Kapalı ağ','Kural: izin ver'",
 1
 ],
 [
@@ -458,7 +458,7 @@
 ],
 [
 "'Quarantined inside Classified'",
-"'Gizli ağın içinde karantinada'",
+"'Kapalı ağın içinde karantinada'",
 1
 ],
 [
@@ -498,12 +498,12 @@
 ],
 [
 "'SEALED','DFX One · Classified'",
-"'MÜHÜRLENDİ','DFX One · Gizli ağ'",
+"'MÜHÜRLENDİ','DFX One · Kapalı ağ'",
 1
 ],
 [
 "'8 approved files signed','Tamper-evident'",
-"'8 onaylı dosya imzalandı','Kurcalama tespitli'",
+"'8 onaylı dosya imzalandı','Değiştirme tespitli'",
 2
 ],
 [
@@ -513,12 +513,12 @@
 ],
 [
 "'Stored inside Classified','Encrypted'",
-"'Gizli ağın içinde saklandı','Şifreli'",
+"'Kapalı ağın içinde saklandı','Şifreli'",
 1
 ],
 [
 "'Next: inbound gateway to Classified'",
-"'Sonraki: Gizli ağa giden ağ geçidi'",
+"'Sonraki: Kapalı ağa giden ağ geçidi'",
 1
 ],
 [
@@ -573,7 +573,7 @@
 ],
 [
 "'CLASSIFIED PC','Analyst'",
-"'GİZLİ AĞ PC’Sİ','Analist'",
+"'KAPALI AĞ PC’Sİ','Analist'",
 1
 ],
 [
@@ -603,7 +603,7 @@
 ],
 [
 "'Encrypt for partner delivery'",
-"'Ortak teslimi için şifrele'",
+"'Taşınabilir bellek için şifrele'",
 1
 ],
 [
@@ -613,7 +613,7 @@
 ],
 [
 "'DATA OWNER · APPROVER','Classified'",
-"'VERİ SAHİBİ · ONAYLAYAN','Gizli ağ'",
+"'ONAYLAYAN','Kapalı ağ'",
 1
 ],
 [
@@ -683,7 +683,7 @@
 ],
 [
 "'ENCRYPTED USB','Cooperation partner'",
-"'ŞİFRELİ USB','İş birliği yapılan kurum'",
+"'ŞİFRELİ USB','İlgili kurum'",
 1
 ],
 [
@@ -745,7 +745,7 @@
 ],
 [
 "'CLASSIFIED (AIR-GAPPED)'",
-"'GİZLİ (HAVA BOŞLUKLU)'",
+"'KAPALI (HAVA BOŞLUKLU)'",
 1
 ],
 [
@@ -770,12 +770,12 @@
 ],
 [
 "'DATA OWNER · APPROVER'",
-"'VERİ SAHİBİ · ONAYLAYAN'",
+"'ONAYLAYAN · YÖNETİCİ / OPERATÖR'",
 1
 ],
 [
 "'CLASSIFIED USER'",
-"'GİZLİ AĞ KULLANICISI'",
+"'KAPALI AĞ KULLANICISI'",
 1
 ],
 [

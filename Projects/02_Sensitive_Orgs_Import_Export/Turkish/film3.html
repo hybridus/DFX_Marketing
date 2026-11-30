@@ -15,7 +15,7 @@ function zone(x0,y0,x1,y1,col,label){
 
 function flab(x,y,col,label,fs,op){var o=I(x,y,0),k=ISO.cam.s;se('text',{transform:'matrix('+(0.866*k)+' '+(0.5*k)+' '+(-0.866*k)+' '+(0.5*k)+' '+o[0]+' '+o[1]+')',x:0,y:0,style:'font:700 '+(fs||22)+'px Inter;fill:'+col+';letter-spacing:.14em;opacity:'+(op||.9)},label,floor);}
 zone(0,-800,960,640,'#4F8FC9','AÇIK AĞ');
-zone(1300,-900,2520,640,'#9B6FD8','GİZLİ (HAVA BOŞLUKLU)');
+zone(1300,-900,2520,640,'#9B6FD8','KAPALI (HAVA BOŞLUKLU)');
 ISO.P([I(960,-900),I(1300,-900),I(1300,560),I(960,560)],'#10151B','none',floor);
 var FL=[],FLN={};function flow(pts,col,dash,name){FL.push(pts);if(name)FLN[name]=pts;var n=pts.length,e=pts[n-1],q=pts[n-2],dx=e[0]-q[0],dy=e[1]-q[1],Ln=Math.hypot(dx,dy);dx/=Ln;dy/=Ln;var A=64,W=36,bx=e[0]-dx*A,by=e[1]-dy*A,px=-dy,py=dx;
  var line=pts.slice(0,n-1).concat([[bx+dx*4,by+dy*4]]).map(function(p){var a=I(p[0],p[1],1.2);return a[0].toFixed(1)+','+a[1].toFixed(1);}).join(' ');
@@ -70,8 +70,8 @@ items.sort(function(a,b){return a[0]-b[0];}).forEach(function(i){i[1]();});
 flab(70,420,'#E6EDF5','MEDIA TRANSFER STATION',13,.85);
 flab(60,-470,'#E6EDF5','SOC · DENETİM KONSOLU',13,.85);
 flab(560,-440,'#E6EDF5','STANDART KULLANICI PC’Sİ',13,.85);
-flab(2040,-700,'#E6EDF5','VERİ SAHİBİ · ONAYLAYAN',13,.85);
-flab(2060,120,'#E6EDF5','GİZLİ AĞ KULLANICISI',13,.85);
+flab(2040,-700,'#E6EDF5','ONAYLAYAN · YÖNETİCİ / OPERATÖR',13,.85);
+flab(2060,120,'#E6EDF5','KAPALI AĞ KULLANICISI',13,.85);
 
 /* Internet cloud (outside Public) */
 (function(){var c=I(600,-1120,70),cg=se('g',{transform:'translate('+c[0]+' '+c[1]+')'},undefined,s);

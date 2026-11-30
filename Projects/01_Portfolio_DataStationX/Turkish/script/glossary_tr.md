@@ -5,7 +5,7 @@ Decided autonomously 2026-11-26 while Burak was away; all lines are open to his 
 | English | Turkish (voice) | Turkish (screen) | Note |
 |---|---|---|---|
 | Corporate network | Kurumsal ağ | KURUMSAL AĞ / Kurumsal ağ | |
-| Classified network | Gizli ağ | GİZLİ AĞ / Gizli ağ | "Air-gapped" kept on screen as the common technical term |
+| Classified network | Kapalı ağ | KAPALI AĞ / Kapalı ağ | "Air-gapped" kept on screen as the common technical term |
 | Industrial OT / OT | Endüstriyel OT | OT AĞI / OT ağı | speech says "Endüstriyel OT" |
 | Isolated OT | izole sistemler | İZOLE OT | |
 | DFX Media Transfer Station, DFX One (Platform), DFX TruCDR, DFX Malware Mitigation Sandbox, DFX Unidirectional Gateway, DFX PASS, DataFlowX | unchanged | unchanged | Turkish suffixes with apostrophe: DFX One'dan, DFX One'ın |

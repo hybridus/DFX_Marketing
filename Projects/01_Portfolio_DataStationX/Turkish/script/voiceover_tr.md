@@ -5,7 +5,7 @@ Kaynak: `../script/voiceover.md` (İngilizce, kilitli).
 
 | Dosya | Sahne | Türkçe satır |
 |---|---|---|
-| s00 | 0 Açılış, bölge turu, risk | Üç ağ. Kurumsal. Gizli. Ve Endüstriyel OT, tesisinizi çalıştıran sistemler. Dosyaların bu ağlar arasında taşınması gerekir. Ve tek bir virüslü USB, kurduğunuz her sınırı aşabilir. |
+| s00 | 0 Açılış, bölge turu, risk | Üç ağ. Kurumsal. Kapalı. Ve Endüstriyel OT, tesisinizi çalıştıran sistemler. Dosyaların bu ağlar arasında taşınması gerekir. Ve tek bir virüslü USB, kurduğunuz her sınırı aşabilir. |
 | s01 | 1 Kurumsal | Her gün çalışanlar; raporları, güncellemeleri ve proje dosyalarını çıkarılabilir medyayla bu sınırların ötesine taşır. |
 | s02 | 2 Media Transfer Station | Her şey DFX Media Transfer Station'da başlar. Çalışan USB'yi takar ve kimlik kartıyla oturum açar. Dosyaları seçer, hedef olarak OT'yi belirler ve gönderir. Henüz hiçbir şey ağa dokunmadı. |
 | s03 | 3 Politika | DFX One politikayı uygular: hangi kullanıcı, hangi hedef, hangi dosya türü. |

@@ -8,7 +8,7 @@
 ],
 [
 "'CLASSIFIED (AIR-GAPPED)'",
-"'GİZLİ (HAVA BOŞLUKLU)'",
+"'KAPALI (HAVA BOŞLUKLU)'",
 1
 ],
 [
@@ -35,7 +35,7 @@
 ],
 [
 "'CLASSIFIED NETWORK','Air-gapped. Sensitive data, no direct connection in'",
-"'GİZLİ AĞ','Hava boşluklu. Hassas veri, dışarıdan doğrudan bağlantı yok'",
+"'KAPALI AĞ','Hava boşluklu. Hassas veri, dışarıdan doğrudan bağlantı yok'",
 1
 ],
 [
@@ -195,7 +195,7 @@
 ],
 [
 "['Corporate network','Standard network','#4F8FC9'],['Classified network','Air-gapped','#9B6FD8'],['OT network','Machines and CNC','#2CC4D9']",
-"['Kurumsal ağ','Standart ağ','#4F8FC9'],['Gizli ağ','Hava boşluklu','#9B6FD8'],['OT ağı','Makineler ve CNC','#2CC4D9']",
+"['Kurumsal ağ','Standart ağ','#4F8FC9'],['Kapalı ağ','Hava boşluklu','#9B6FD8'],['OT ağı','Makineler ve CNC','#2CC4D9']",
 1
 ],
 [

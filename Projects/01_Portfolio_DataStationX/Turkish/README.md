@@ -17,4 +17,4 @@ Yeniden üretim: `python3 -I i18n/build_tr.py && ./render.sh && python3 -I mix_t
 
 Zamanlama: görüntü İngilizceyle aynı. Sahne 0'da risk satırı 19.4–23.5 s; s01 23.95 s; s05 88.5 s, s06 97.6 s (Türkçe s05 daha uzun). Sahne 0 ve s02 duraklarda kesilip ilgili görsel ana oturtulur.
 
-Açık noktalar (Burak onayı): (1) ses kulakla seçilmedi; (2) slogan "Akışı Kontrol Edin, Operasyonu Güvenceye Alın" önerilen çeviridir, ekranda yazılı değildir; (3) sözlük tercihleri (Gizli ağ, arındırıldı, mühür, Denetim kaydı).
+Açık noktalar (Burak onayı): (1) ses kulakla seçilmedi; (2) slogan "Akışı Kontrol Edin, Operasyonu Güvenceye Alın" önerilen çeviridir, ekranda yazılı değildir; (3) sözlük tercihleri (Kapalı ağ, arındırıldı, mühür, Denetim kaydı).
